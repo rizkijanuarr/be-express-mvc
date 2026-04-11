@@ -1,5 +1,7 @@
 # Backend Express MVC (be-express-mvc)
 
+![Cover Image](thumbnail.png)
+
 Backend Express.JS arsitektur **MVC** dengan **TypeScript**.
 
 ## 🚀 Fitur Utama
